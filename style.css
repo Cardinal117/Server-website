@@ -1,0 +1,271 @@
+/* Solo Leveling inspired dark theme for body */
+body {
+  background-color: #181a20; /* Deep dark blue */
+  color: #bfc9e3; /* Soft blue-gray */
+  font-family: "Press Start 2P", cursive;
+}
+
+/* Navbar styling */
+.navbar {
+  font-family: "Press Start 2P", cursive;
+  border-bottom: 3px solid #2d3340; /* Muted blue border */
+  letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link,
+.dropdown-item {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #bfc9e3; /* Soft blue-gray */
+}
+
+.navbar-nav .nav-link:hover,
+.dropdown-item:hover {
+  color: #4f8cff; /* Bright blue on hover */
+}
+
+/* Carousel container */
+.carousel-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #181a20;
+}
+
+.carousel-item img {
+  width: auto;
+  height: 500px;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(44, 62, 80, 0.5); /* Blue-black overlay */
+  border-radius: 50%;
+}
+
+.card-img-top.item-img.img-fluid {
+  width: 100%;
+  max-width: 200px; /* Smaller size for controls images/gifs */
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto; /* Center the image */
+}
+
+.controls .card {
+  max-width: 250px;
+  margin: 0 auto 1rem;
+  background-color: #23263a; /* Match main dark blue */
+  border: 1px solid #2d3340; /* Consistent muted blue border */
+}
+.controls .item-img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+}
+.controls .card-body {
+  padding: 1rem;
+}
+.controls .card-title {
+  font-size: 12px;
+  color: #4f8cff; /* Bright blue for consistency */
+}
+.controls .card-text {
+  font-size: 10px;
+  color: #bfc9e3; /* Soft blue-gray text */
+}
+.controls .item-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+}
+
+/* Skills section grid and card styling */
+.skills .card {
+  max-width: 800px;
+  margin: 0 auto 1rem;
+  background-color: #23263a; /* Match main dark blue */
+  border: 1px solid #2d3340; /* Consistent muted blue border */
+}
+.skills .item-img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 0.5rem;
+}
+.skills .card-body {
+  padding: 1rem;
+}
+.skills .card-title {
+  font-size: 14px;
+  color: #4f8cff; /* Bright blue for consistency */
+}
+.skills .card-text {
+  font-size: 10px;
+  color: #bfc9e3; /* Soft blue-gray text */
+}
+.skills .card-text ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style-type: square;
+}
+.skills .card-text li {
+  margin-bottom: 0.5rem;
+  color: #bfc9e3; /* Soft blue-gray text */
+}
+.skills .card-text li strong {
+  color: #4f8cff; /* Bright blue for emphasized text */
+}
+.skills .item-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(800px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+}
+.skills .weapon-badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.skills .weapon-badge a {
+  background-color: #23263a; /* Match main dark blue */
+  color: #4f8cff; /* Bright blue text */
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  font-size: 10px;
+  border: 1px solid #2d3340; /* Consistent muted blue border */
+}
+.skills .weapon-badge a:hover {
+  background-color: #4f8cff; /* Bright blue on hover */
+  color: #23263a; /* Dark blue text on hover */
+}
+
+/* Tab styling */
+.nav-tabs {
+  border-bottom: 2px solid #2d3340;
+}
+
+.nav-tabs .nav-link {
+  color: #bfc9e3;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-family: "Press Start 2P", cursive;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #23263a; /* Dark blue */
+  border-color: #4f8cff; /* Bright blue border */
+  color: #4f8cff; /* Bright blue for active tab */
+}
+
+.nav-tabs .nav-link:hover {
+  border-color: #4f8cff;
+  color: #4f8cff;
+}
+
+/* Sub-tab styling */
+.sub-tabs {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.sub-tabs .nav-link {
+  color: #7a8bbd; /* Muted blue */
+  font-size: 10px;
+}
+
+.sub-tabs .nav-link.active {
+  color: #4f8cff;
+  background-color: #23263a;
+}
+
+.sub-tabs .nav-link:hover {
+  color: #4f8cff;
+}
+
+/* Mod section styling */
+.mod-section,
+.subsection {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background-color: #23263a; /* Dark blue */
+  border: 2px solid #2d3340;
+}
+
+.item-row {
+  background-color: #23263a;
+  border: 1px solid #2d3340;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+.item-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.recipe-img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-top: 1rem;
+}
+
+h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #4f8cff; /* Bright blue for mod titles */
+}
+
+h3 {
+  font-size: 12px;
+  color: #bfc9e3;
+}
+
+h4 {
+  font-size: 12px;
+  color: #ffb400; /* Gold for obtaining method header */
+}
+
+p {
+  font-size: 10px;
+  color: #7a8bbd; /* Muted blue for text */
+}
+
+.item-table {
+  background-color: #23263a;
+  border: 1px solid #2d3340;
+  margin-bottom: 1rem;
+}
+
+.item-table th,
+.item-table td {
+  border: 1px solid #2d3340;
+  padding: 0.5rem;
+  background-color: #2d3340;
+  color: #4f8cff; /* Bright blue for table headers */
+}
+
+.item-table th {
+  background-color: #2d3340;
+  color: #4f8cff; /* Bright blue for table headers */
+}
+
+/* Search bar styling */
+.search-input {
+  margin-bottom: 1rem;
+}
+
+/* Content padding */
+.content-container {
+  padding: 2rem;
+}

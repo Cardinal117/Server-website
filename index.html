@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Server Item Showcase</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Press Start 2P Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="/style.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Dungeon Crawlers</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#weapons-tab" data-bs-toggle="tab"
+              data-bs-target="#weapons">Weapons</a></li>
+          <li class="nav-item"><a class="nav-link" href="#armors-tab" data-bs-toggle="tab"
+              data-bs-target="#armors">Armors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#artifacts-tab" data-bs-toggle="tab"
+              data-bs-target="#artifacts">Artifacts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#magic-tab" data-bs-toggle="tab"
+              data-bs-target="#magic">Magic</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Mods
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#epic_fight">Epic Fight</a></li>
+              <li><a class="dropdown-item" href="#irons_spellbooks_magic">Iron's Spells 'n Spellbooks</a></li>
+              <li><a class="dropdown-item" href="#mahou_tsukai_magic">Mahou Tsukai</a></li>
+              <li><a class="dropdown-item" href="#create_crafts">Create Crafts & Additions</a></li>
+              <li><a class="dropdown-item" href="#epic_knights">Epic Knights</a></li>
+              <li><a class="dropdown-item" href="#samurai_dynasty">Samurai Dynasty</a></li>
+              <li><a class="dropdown-item" href="#dungeons_artifacts">Dungeons Artifacts</a></li>
+              <li><a class="dropdown-item" href="#relics">Relics</a></li>
+              <li><a class="dropdown-item" href="#mc_dungeons_artifacts">MC Dungeons Artifacts</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div class="carousel-container">
+    <div id="carouselExampleAutoplaying" class="carousel slide carousel-dark" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/images/epicFightLogo.png" class="d-block img-fluid" alt="Epic Fight Logo">
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://wsrv.nl/?url=https%3A%2F%2Firon431.github.io%2FIrons-Spellbooks-Docs%2Fimg%2Fspellbooks-title-small-background.png&n=-1"
+            class="d-block img-fluid" alt="Iron's Spells 'n Spellbooks Logo">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.tlauncher.org/images/maxre345644224sdefault.jpg" class="d-block img-fluid"
+            alt="Mahou Tsukai Logo">
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://wsrv.nl/?url=https%3A%2F%2Fmedia.forgecdn.net%2Fattachments%2F1156%2F586%2Fcreate_stuff_title_final-png.png&n=-1"
+            class="d-block img-fluid" alt="Create Crafts & Additions">
+        </div>
+        <div class="carousel-item">
+          <img src="https://cdn.modrinth.com/data/cached_images/5e67e18f8e368cf1bbdfe006ab8941516ee60cec.webp"
+            class="d-block img-fluid" alt="Epic Knights Logo">
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://wsrv.nl/?url=https%3A%2F%2Fwww.dropbox.com%2Fscl%2Ffi%2Fi1uj0agxe82r694kas9pw%2FEpic-Samurai-s.png%3Frlkey%3Dytalttq9tbiyzbg6g4zn28wac%26st%3Dqge30jti%26dl%3D1&n=-1"
+            class="d-block img-fluid" alt="Samurai Dynasty Logo">
+        </div>
+        <div class="carousel-item">
+          <img src="https://cdn.modrinth.com/data/KEoZdemO/images/73220e2a374e78b29b94f891b130c7e1e199d677.png"
+            class="d-block img-fluid" alt="Dungeons Artifacts Logo">
+        </div>
+        <div class="carousel-item">
+          <img src="https://www.9minecraft.net/wp-content/uploads/2025/05/Thumbnail-Relics-Arcane-Abilities-Mod.png"
+            class="d-block img-fluid" alt="Relics Logo">
+        </div>
+        <div class="carousel-item">
+          <img src="https://cdn.modrinth.com/data/xweQBqAC/images/396fb104e245b332b5a8217da295949f81e5ed1b.png"
+            class="d-block img-fluid" alt="MC Dungeons Artifacts Logo">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Content Sections -->
+  <div class="container content-container">
+    <div class="search-input">
+      <input type="text" id="itemSearch" class="form-control bg-dark text-white" placeholder="Search items...">
+    </div>
+    <ul class="nav nav-tabs" id="itemTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="weapons-tab" data-bs-toggle="tab" data-bs-target="#weapons" type="button"
+          role="tab" aria-controls="weapons" aria-selected="true">Weapons</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="armors-tab" data-bs-toggle="tab" data-bs-target="#armors" type="button" role="tab"
+          aria-controls="armors" aria-selected="false">Armors</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="artifacts-tab" data-bs-toggle="tab" data-bs-target="#artifacts" type="button"
+          role="tab" aria-controls="artifacts" aria-selected="false">Artifacts</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="magic-tab" data-bs-toggle="tab" data-bs-target="#magic" type="button" role="tab"
+          aria-controls="magic" aria-selected="false">Magic</button>
+      </li>
+    </ul>
+    <div class="tab-content" id="itemTabContent">
+      <!-- Weapons -->
+      <div class="tab-pane fade show active" id="weapons" role="tabpanel" aria-labelledby="weapons-tab">
+        <ul class="nav nav-pills sub-tabs">
+          <li class="nav-item"><a class="nav-link" href="#epic_fight">Epic Fight</a></li>
+          <li class="nav-item"><a class="nav-link" href="#controls">Epic Fight: Controls</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Epic Fight: Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#epic_knights">Epic Knights</a></li>
+          <li class="nav-item"><a class="nav-link" href="#samurai_dynasty">Samurai Dynasty</a></li>
+          <li class="nav-item"><a class="nav-link" href="#create_crafts">Create Crafts & Additions</a></li>
+        </ul>
+        <div id="epic_fight" class="mod-section">
+          <h2>Epic Fight</h2>
+          <div class="item-row row">
+            <div class="col-md-6">
+              <img src="https://placehold.co/300x300?text=Katana" class="item-img img-fluid"
+                alt="Katana from Epic Fight">
+            </div>
+            <div class="col-md-6">
+              <table class="item-table table table-bordered">
+                <tr>
+                  <th>Title</th>
+                  <td>Katana</td>
+                </tr>
+                <tr>
+                  <th>Description</th>
+                  <td>A swift two-handed Japanese sword with unique attack animations and fast strikes.</td>
+                </tr>
+              </table>
+              <h4>Obtaining Method</h4>
+              <p>Crafted with 2 Iron Ingots and 1 Stick in a crafting table or smithing table.</p>
+              <img src="https://placehold.co/150x150?text=Katana+Recipe" class="recipe-img"
+                alt="Katana Crafting Recipe">
+            </div>
+          </div>
+          <div class="item-row row">
+            <div class="col-md-6">
+              <img src="https://placehold.co/300x300?text=Longsword" class="item-img img-fluid"
+                alt="Longsword from Epic Fight">
+            </div>
+            <div class="col-md-6">
+              <table class="item-table table table-bordered">
+                <tr>
+                  <th>Title</th>
+                  <td>Longsword</td>
+                </tr>
+                <tr>
+                  <th>Description</th>
+                  <td>A balanced weapon with sweeping attacks and good range.</td>
+                </tr>
+              </table>
+              <h4>Obtaining Method</h4>
+              <p>Crafted with 2 Iron Ingots and 1 Stick.</p>
+              <img src="https://placehold.co/150x150?text=Longsword+Recipe" class="recipe-img"
+                alt="Longsword Crafting Recipe">
+            </div>
+          </div>
+        </div>
+        <!-- Controls section -->
+        <div id="controls" class="subsection controls">
+          <h2>Controls</h2>
+          <div class="item-row row">
+            <div class="col-md-12">
+              <div class="card bg-dark text-white border-0">
+                <img
+                  src="https://github.com/MetalKnight56/EpicFight-Files/blob/Wiki-Images/Images/controls2.gif?raw=true"
+                  class="card-img-top item-img img-fluid" alt="Basic Attack GIF">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Basic Attacks</h5>
+                  <p class="card-text">Click on your default attack key & perform basic attacks.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="card bg-dark text-white border-0">
+                <img
+                  src="https://github.com/MetalKnight56/EpicFight-Files/blob/Wiki-Images/Images/controls4.gif?raw=true"
+                  class="card-img-top item-img img-fluid" alt="Roll/Dodge GIF">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Charged Attacks</h5>
+                  <p class="card-text">Press and hold the attack button to perform charged attacks. <br><br>
+                    Only works if your weapon is charged. (The icon must be blue at the bottom right of the screen).
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="card bg-dark text-white border-0">
+                <img
+                  src="https://github.com/MetalKnight56/EpicFight-Files/blob/Wiki-Images/Images/controls3.gif?raw=true"
+                  class="card-img-top item-img img-fluid" alt="Special Skill GIF">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Sprint Attacks</h5>
+                  <p class="card-text">Running and attacking performs sprint attacks.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="card bg-dark text-white border-0">
+                <img
+                  src="https://github.com/MetalKnight56/EpicFight-Files/blob/Wiki-Images/Images/controls1.gif?raw=true"
+                  class="card-img-top item-img img-fluid" alt="Switch Stance GIF">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Combat | Mining modes</h5>
+                  <p class="card-text">Toggle building|combat mode (default: R)</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="card bg-dark text-white border-0">
+                <img
+                  src="https://github.com/MetalKnight56/EpicFight-Files/blob/Wiki-Images/Images/controls5.gif?raw=true"
+                  class="card-img-top item-img img-fluid" alt="Switch Stance GIF">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Jump Attacks</h5>
+                  <p class="card-text">Jump and attack to perform jump attacks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Skills Section -->
+          <div id="skills" class="subsection skills">
+            <h2>Skills</h2>
+            <div class="item-row row">
+              <h2>Dodge Skills</h2>
+              <h3>Only one Dodge skill can be equipped at once.</h3>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/roll.gif?raw=true"
+                    class="item-img img-fluid" alt="Roll Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Roll</h5>
+                    <ul class="card-text text-white">
+                      <li>You can roll in all 4 directions by walking and pressing the dodge key [default = "Left Alt"]
+                      </li>
+                      <li>While executing this skill you are immune to physical attacks</li>
+                      <li>This skill requires 4 Stamina points to use (configurable with datapacks)</li>
+                      <li>The stamina impact and speed of the skill are affected by the "weight" of your armor</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/step.gif?raw=true"
+                    class="item-img img-fluid" alt="Step Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Step</h5>
+                    <ul class="card-text text-white">
+                      <li>You can step in all 4 directions by walking and pressing the dodge key [default = "Left Alt"]
+                      </li>
+                      <li>While executing this skill you are immune to physical attacks</li>
+                      <li>This skill requires 3 Stamina points to use (configurable with datapacks)</li>
+                      <li>The stamina impact and speed of the skill are affected by the "weight" of your armor</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <h2>Guard Skills</h2>
+              <h3>Guard skill can always be equipped but only one addon can be equipped at once.</h3>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/guard.gif?raw=true"
+                    class="item-img img-fluid" alt="Guard Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Guard</h5>
+                    <ul class="card-text text-white">
+                      <li>You can block attacks by pressing the default use item key [default = Right Mouse Button]</li>
+                      <li>While blocking a hit, you get stunned for a short time</li>
+                      <li>As consecutive blocks are performed without pauses, stamina use increases (x0.6 to x1.2)</li>
+                      <li>Learn Parrying or Impact Guard skills to reduce consecutive block penalties</li>
+                    </ul>
+                    <p><strong>Available Weapon Types</strong></p>
+                    <div class="weapon-badge">
+                      <a href="https://epicfightmod.fandom.com/wiki/Sword" target="_blank">Sword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Axe" target="_blank">Axe</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Longsword" target="_blank">Longsword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Greatsword" target="_blank">Greatsword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Spear" target="_blank">Spear</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Tachi" target="_blank">Tachi</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Uchigatana" target="_blank">Uchigatana</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/parrying.gif?raw=true"
+                    class="item-img img-fluid" alt="Parrying Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Parrying</h5>
+                    <ul class="card-text text-white">
+                      <li>Avoid consecutive penalties by timing blocks to match enemy attacks with this skill</li>
+                      <li>You will be able to block projectiles</li>
+                      <li>The Guard skill needs to be learned first, to learn the Parrying skill</li>
+                    </ul>
+                    <p><strong>Available Weapon Types</strong></p>
+                    <div class="weapon-badge">
+                      <a href="https://epicfightmod.fandom.com/wiki/Sword" target="_blank">Sword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Longsword" target="_blank">Longsword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Tachi" target="_blank">Tachi</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Uchigatana" target="_blank">Uchigatana</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/impact_guard.gif?raw=true"
+                    class="item-img img-fluid" alt="Impact Guard Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Impact Guard</h5>
+                    <ul class="card-text text-white">
+                      <li>This skill will reduce the consecutive block penalty, from 0.6 per stack to 0.2</li>
+                      <li>Block explosions, fire, projectiles, and magic with 80% reduced damage</li>
+                      <li>The Guard skill needs to be learned first, to learn the Impact Guard skill</li>
+                    </ul>
+                    <p><strong>Available Weapon Types</strong></p>
+                    <div class="weapon-badge">
+                      <a href="https://epicfightmod.fandom.com/wiki/Spear" target="_blank">Spear</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Longsword" target="_blank">Longsword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Tachi" target="_blank">Tachi</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Greatsword" target="_blank">Greatsword</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <h2>Passive Skills</h2>
+              <h3>You have access to 3 Passive Skill Slots, and only one may be equipped per slot.</h3>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/technician.gif?raw=true"
+                    class="item-img img-fluid" alt="Technician Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Technician</h5>
+                    <ul class="card-text text-white">
+                      <li>Dodge in sync with enemy attacks to regain used stamina</li>
+                      <li>Grants +0.4 Stamina Regen</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/berserker.gif?raw=true"
+                    class="item-img img-fluid" alt="Berserker Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Berserker</h5>
+                    <ul class="card-text text-white">
+                      <li>Gain 0.3% DMG and 0.5% SPD boost per 1% lost health (e.g., 9/10♡ = 3%+ DMG | 5%+ SPD)</li>
+                      <li>Limiting attack speed increase to 5% (e.g., 1/10♡ = 27%+ damage / 5%+ speed)</li>
+                      <li>Grants +6 Stamina Points</li>
+                      <li>DMG = Damage | SPD = Speed</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/sword_master.gif?raw=true"
+                    class="item-img img-fluid" alt="Sword Master Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Sword Master</h5>
+                    <ul class="card-text text-white">
+                      <li>This skill grants a notable boost with a 30% increase in attack speed</li>
+                      <li>Grants +0.2 Stamina Regen</li>
+                      <li>Grants +2 Stamina Points</li>
+                    </ul>
+                    <p><strong>Available Weapon Types</strong></p>
+                    <div class="weapon-badge">
+                      <a href="https://epicfightmod.fandom.com/wiki/Sword" target="_blank">Sword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Longsword" target="_blank">Longsword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Tachi" target="_blank">Tachi</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Uchigatana" target="_blank">Uchigatana</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img
+                    src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/stamina_pillager.gif?raw=true"
+                    class="item-img img-fluid" alt="Stamina Pillager Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Stamina Pillager</h5>
+                    <ul class="card-text text-white">
+                      <li>Upon killing a mob, recover 30% of missing stamina (e.g., 60% -> 69% / 10% -> 37%)</li>
+                      <li>Grants +3 Stamina points</li>
+                      <li>Grants +10% Attack Damage</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/death_harvest.gif?raw=true"
+                    class="item-img img-fluid" alt="Death Harvest Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Death Harvest</h5>
+                    <ul class="card-text text-white">
+                      <li>Refill weapon charge on innate skill kills, based on weapon damage and enemies defeated</li>
+                      <li>Grants +15% Attack Damage</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img
+                    src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/forbidden_strength.gif?raw=true"
+                    class="item-img img-fluid" alt="Forbidden Strength Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Forbidden Strength</h5>
+                    <ul class="card-text text-white">
+                      <li>Enables health usage when stamina is depleted</li>
+                      <li>Grants +2 Hearts (+4 Max Health)</li>
+                      <li>Grants +5% Attack Damage</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img
+                    src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/emergency_escape.gif?raw=true"
+                    class="item-img img-fluid" alt="Emergency Escape Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Emergency Escape</h5>
+                    <ul class="card-text text-white">
+                      <li>Cancel your attacks with dodges</li>
+                      <li>Enables dodging even when stamina is depleted</li>
+                      <li>Grants +0.3 Stamina Regen</li>
+                      <li>Default cooldown of 15 seconds</li>
+                    </ul>
+                    <p><strong>Available Weapon Types</strong></p>
+                    <div class="weapon-badge">
+                      <a href="https://epicfightmod.fandom.com/wiki/Sword" target="_blank">Sword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Dagger" target="_blank">Dagger</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Uchigatana" target="_blank">Uchigatana</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img
+                    src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/hyper_vitality.gif?raw=true"
+                    class="item-img img-fluid" alt="Hyper Vitality Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Hyper Vitality</h5>
+                    <ul class="card-text text-white">
+                      <li>Permits the use of stamina for innate weapon skills</li>
+                      <li>Applies a default 20% cooldown to the innate power of the weapon</li>
+                      <li>Grants +2 Hearts (+4 Max Health)</li>
+                      <li>Grants +2 Stamina points</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/endurance.gif?raw=true"
+                    class="item-img img-fluid" alt="Endurance Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Endurance</h5>
+                    <ul class="card-text text-white">
+                      <li>Get 12s stun resistance based on attack preparation stamina spent when hit</li>
+                      <li>Default cooldown of 30 seconds</li>
+                      <li>Costs 30% of your current stamina converting it into a 30% stun shield</li>
+                      <li>Grants +2 Hearts (+4 Max Health)</li>
+                      <li>Grants +4 Stamina points</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <h2>Mobility Skills</h2>
+              <h3>You can only enable one mobility skill, that may assist you on your movement.</h3>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img
+                    src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/demolition_leap.gif?raw=true"
+                    class="item-img img-fluid" alt="Demolition Leap Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Demolition Leap</h5>
+                    <ul class="card-text text-white">
+                      <li>Collect energy, propel yourself, and cut subsequent fall damage by 50%</li>
+                      <li>Can be paired with Meteor Slam for a hulk-like movement</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img
+                    src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/phantom_ascent.gif?raw=true"
+                    class="item-img img-fluid" alt="Phantom Ascent Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Phantom Ascent</h5>
+                    <ul class="card-text text-white">
+                      <li>Grants an additional mid-air jump (Jump amount is configurable with datapacks)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <h2>Revelation Skills</h2>
+              <h3>You may only learn one revelation skill at once.</h3>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/meteor_slam.gif?raw=true"
+                    class="item-img img-fluid" alt="Meteor Slam Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Meteor Slam</h5>
+                    <ul class="card-text text-white">
+                      <li>Perform a powerful ground slam. Damage and stamina cost increase with height</li>
+                      <li>Perform a Meteor Slam by simply looking down while airborne</li>
+                      <li>Risk damage if fall surpasses stamina limit</li>
+                      <li>Stamina consumption is based on fall damage</li>
+                    </ul>
+                    <p><strong>Available Weapon Types</strong></p>
+                    <div class="weapon-badge">
+                      <a href="https://epicfightmod.fandom.com/wiki/Tachi" target="_blank">Tachi</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Spear" target="_blank">Spear</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Longsword" target="_blank">Longsword</a>
+                      <a href="https://epicfightmod.fandom.com/wiki/Greatsword" target="_blank">Greatsword</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-12">
+                <div class="card bg-dark text-white border-0">
+                  <img src="https://github.com/MetalKnight56/EpicFight-Docs/blob/main/images/revelation.gif?raw=true"
+                    class="item-img img-fluid" alt="Revelation Example GIF">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold">Revelation</h5>
+                    <ul class="card-text text-white">
+                      <li>Defend with blocks, parries, or dodges to amass revelation stacks</li>
+                      <li>Exceeding the threshold allows a powerful knockdown heavy attack to your enemies</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="epic_knights" class="mod-section">
+            <h2>Epic Knights</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Iron+Sword" class="item-img img-fluid"
+                  alt="Iron Sword from Epic Knights">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Iron Sword</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Medieval-style sword with enhanced durability.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Found in Dungeons and Taverns structures or crafted with iron ingots.</p>
+                <img src="https://placehold.co/150x150?text=Sword+Recipe" class="recipe-img"
+                  alt="Iron Sword Crafting Recipe">
+              </div>
+            </div>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Halberd" class="item-img img-fluid"
+                  alt="Halberd from Epic Knights">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Halberd</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Poleaxe weapon for reach attacks.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with iron and sticks.</p>
+                <img src="https://placehold.co/150x150?text=Halberd+Recipe" class="recipe-img"
+                  alt="Halberd Crafting Recipe">
+              </div>
+            </div>
+          </div>
+          <div id="samurai_dynasty" class="mod-section">
+            <h2>Samurai Dynasty</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Naginata" class="item-img img-fluid"
+                  alt="Naginata from Samurai Dynasty">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Naginata</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Long polearm weapon for sweeping attacks.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with bamboo and iron.</p>
+                <img src="https://placehold.co/150x150?text=Naginata+Recipe" class="recipe-img"
+                  alt="Naginata Crafting Recipe">
+              </div>
+            </div>
+          </div>
+          <div id="create_crafts" class="mod-section">
+            <h2>Create Crafts & Additions</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Flamethrower" class="item-img img-fluid"
+                  alt="Flamethrower from Create Crafts & Additions">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Flamethrower</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Fire-based weapon using Create components.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with Create parts and fuel.</p>
+                <img src="https://placehold.co/150x150?text=Flamethrower+Recipe" class="recipe-img"
+                  alt="Flamethrower Crafting Recipe">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Armors -->
+        <div class="tab-pane fade" id="armors" role="tabpanel" aria-labelledby="armors-tab">
+          <ul class="nav nav-pills sub-tabs">
+            <li class="nav-item"><a class="nav-link" href="#epic_knights_armors">Epic Knights</a></li>
+            <li class="nav-item"><a class="nav-link" href="#samurai_dynasty_armors">Samurai Dynasty</a></li>
+          </ul>
+          <div id="epic_knights_armors" class="mod-section">
+            <h2>Epic Knights</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Knight+Armor" class="item-img img-fluid"
+                  alt="Knight Armor from Epic Knights">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Knight Armor</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Heavy medieval armor set for high protection.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with iron plates and materials.</p>
+                <img src="https://placehold.co/150x150?text=Armor+Recipe" class="recipe-img"
+                  alt="Knight Armor Crafting Recipe">
+              </div>
+            </div>
+          </div>
+          <div id="samurai_dynasty_armors" class="mod-section">
+            <h2>Samurai Dynasty</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Samurai+Armor" class="item-img img-fluid"
+                  alt="Samurai Armor from Samurai Dynasty">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Samurai Armor</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Japanese-style armor with mobility and upgrades.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with bamboo, leather, iron; upgrade with Yokai drops.</p>
+                <img src="https://placehold.co/150x150?text=Samurai+Recipe" class="recipe-img"
+                  alt="Samurai Armor Crafting Recipe">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Artifacts -->
+        <div class="tab-pane fade" id="artifacts" role="tabpanel" aria-labelledby="artifacts-tab">
+          <ul class="nav nav-pills sub-tabs">
+            <li class="nav-item"><a class="nav-link" href="#dungeons_artifacts">Dungeons Artifacts</a></li>
+            <li class="nav-item"><a class="nav-link" href="#relics">Relics</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mc_dungeons_artifacts">MC Dungeons Artifacts</a></li>
+          </ul>
+          <div id="dungeons_artifacts" class="mod-section">
+            <h2>Dungeons Artifacts</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Blast+Fungus" class="item-img img-fluid"
+                  alt="Blast Fungus from Dungeons Artifacts">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Blast Fungus</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Explosive artifact for area damage.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Found in dungeons or crafted.</p>
+              </div>
+            </div>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Totem+of+Shielding" class="item-img img-fluid"
+                  alt="Totem of Shielding from Dungeons Artifacts">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Totem of Shielding</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Protective totem against attacks.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Loot from structures like villages or dungeons.</p>
+              </div>
+            </div>
+          </div>
+          <div id="relics" class="mod-section">
+            <h2>Relics</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Magic+Mirror" class="item-img img-fluid"
+                  alt="Magic Mirror from Relics">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Magic Mirror</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Teleports player to spawn point.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Found in generated chests or crafted with ender pearls and glass.</p>
+                <img src="https://placehold.co/150x150?text=Mirror+Recipe" class="recipe-img"
+                  alt="Magic Mirror Crafting Recipe">
+              </div>
+            </div>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Arrow+Quiver" class="item-img img-fluid"
+                  alt="Arrow Quiver from Relics">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Arrow Quiver</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Holds extra arrows for quick access.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Loot from structures.</p>
+              </div>
+            </div>
+          </div>
+          <div id="mc_dungeons_artifacts" class="mod-section">
+            <h2>MC Dungeons Artifacts</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Boots+of+Swiftness" class="item-img img-fluid"
+                  alt="Boots of Swiftness from MC Dungeons Artifacts">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Boots of Swiftness</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Increases movement speed.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Found in dungeons or by creating job site with anvil near villager.</p>
+              </div>
+            </div>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Corrupted+Beacon" class="item-img img-fluid"
+                  alt="Corrupted Beacon from MC Dungeons Artifacts">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Corrupted Beacon</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Requires souls; deals damage in a beam.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Loot from structures; souls from killing mobs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Magic -->
+        <div class="tab-pane fade" id="magic" role="tabpanel" aria-labelledby="magic-tab">
+          <ul class="nav nav-pills sub-tabs">
+            <li class="nav-item"><a class="nav-link" href="#scrolls">Scrolls</a></li>
+            <li class="nav-item"><a class="nav-link" href="#books_tomes">Books/Spell Tomes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#magic_items">Items</a></li>
+            <li class="nav-item"><a class="nav-link" href="#irons_spellbooks_magic">Iron's Spells 'n Spellbooks</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mahou_tsukai_magic">Mahou Tsukai</a></li>
+          </ul>
+          <div id="scrolls" class="subsection">
+            <h2>Scrolls</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Spell+Scroll" class="item-img img-fluid"
+                  alt="Spell Scroll from Mahou Tsukai">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Spell Scroll</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Stores powerful spells for casting.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Created via blood circle with catalysts and cloth.</p>
+              </div>
+            </div>
+          </div>
+          <div id="books_tomes" class="subsection">
+            <h2>Books/Spell Tomes</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Fire+Spellbook" class="item-img img-fluid"
+                  alt="Fire Spellbook from Iron's Spells 'n Spellbooks">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Fire Spellbook</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Casts fire-based spells with high damage.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with blaze powder and books.</p>
+                <img src="https://placehold.co/150x150?text=Spellbook+Recipe" class="recipe-img"
+                  alt="Fire Spellbook Crafting Recipe">
+              </div>
+            </div>
+          </div>
+          <div id="magic_items" class="subsection">
+            <h2>Items</h2>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Arcane+Essence" class="item-img img-fluid"
+                  alt="Arcane Essence from Iron's Spells 'n Spellbooks">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Arcane Essence</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Material for spell crafting.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Found in magic structures or dropped by mobs.</p>
+              </div>
+            </div>
+            <div class="item-row row">
+              <div class="col-md-6">
+                <img src="https://placehold.co/300x300?text=Mystic+Dagger" class="item-img img-fluid"
+                  alt="Mystic Dagger from Mahou Tsukai">
+              </div>
+              <div class="col-md-6">
+                <table class="item-table table table-bordered">
+                  <tr>
+                    <th>Title</th>
+                    <td>Mystic Dagger</td>
+                  </tr>
+                  <tr>
+                    <th>Description</th>
+                    <td>Enhances spell damage and used in rituals.</td>
+                  </tr>
+                </table>
+                <h4>Obtaining Method</h4>
+                <p>Crafted with mana and iron.</p>
+                <img src="https://placehold.co/150x150?text=Dagger+Recipe" class="recipe-img"
+                  alt="Mystic Dagger Crafting Recipe">
+              </div>
+            </div>
+          </div>
+          <div id="irons_spellbooks_magic" class="mod-section">
+            <h2>Iron's Spells 'n Spellbooks</h2>
+            <!-- Existing items can be duplicated or left as is; for brevity, assuming they are grouped in subsections above -->
+          </div>
+          <div id="mahou_tsukai_magic" class="mod-section">
+            <h2>Mahou Tsukai</h2>
+            <!-- Existing items grouped in subsections -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS and Custom Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"></script>
+    <script>
+      // Map mod sections to their parent tabs
+      const modToTabMap = {
+        'epic_fight': '#weapons-tab',
+        'epic_knights': '#weapons-tab',
+        'samurai_dynasty': '#weapons-tab',
+        'create_crafts': '#weapons-tab',
+        'epic_knights_armors': '#armors-tab',
+        'samurai_dynasty_armors': '#armors-tab',
+        'dungeons_artifacts': '#artifacts-tab',
+        'relics': '#artifacts-tab',
+        'mc_dungeons_artifacts': '#artifacts-tab',
+        'irons_spellbooks_magic': '#magic-tab',
+        'mahou_tsukai_magic': '#magic-tab',
+        'scrolls': '#magic-tab',
+        'books_tomes': '#magic-tab',
+        'magic_items': '#magic-tab'
+      };
+
+      // Handle Navbar tab links
+      document.querySelectorAll('.navbar-nav .nav-link[data-bs-toggle="tab"]').forEach(link => {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetTab = document.querySelector(this.getAttribute('data-bs-target'));
+          const tabButton = document.querySelector(this.getAttribute('href'));
+          const tab = new bootstrap.Tab(tabButton);
+          tab.show();
+          targetTab.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      // Handle dropdown mod links
+      document.querySelectorAll('.dropdown-item').forEach(link => {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const modSectionId = this.getAttribute('href'); // e.g., #epic_fight
+          const modSection = document.querySelector(modSectionId);
+          if (!modSection) return;
+
+          // Get the parent tab ID from the map
+          const parentTabId = modToTabMap[modSectionId.replace('#', '')];
+          if (parentTabId) {
+            const parentTabButton = document.querySelector(parentTabId);
+            const parentTab = document.querySelector(parentTabButton.getAttribute('data-bs-target'));
+            if (parentTabButton && parentTab) {
+              // Activate the parent tab
+              const tab = new bootstrap.Tab(parentTabButton);
+              tab.show();
+              // Scroll to the mod section after a short delay
+              setTimeout(() => {
+                modSection.scrollIntoView({ behavior: 'smooth' });
+              }, 100);
+            }
+          }
+        });
+      });
+
+      // Handle sub-tab links (clickable subsections)
+      document.querySelectorAll('.sub-tabs .nav-link').forEach(link => {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          const sectionId = this.getAttribute('href');
+          const section = document.querySelector(sectionId);
+          if (section) {
+            section.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // Search functionality
+      const searchInput = document.getElementById('itemSearch');
+      searchInput.addEventListener('input', function () {
+        const filter = this.value.toLowerCase();
+        document.querySelectorAll('.item-row').forEach(row => {
+          const text = row.textContent.toLowerCase();
+          row.style.display = text.includes(filter) ? '' : 'none';
+        });
+      });
+    </script>
+</body>
+
+</html>
